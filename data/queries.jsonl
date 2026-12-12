@@ -1,0 +1,22 @@
+{"id": "q01", "query": "how do I change the password on my account", "relevant": ["doc_001"]}
+{"id": "q02", "query": "I am not receiving the text message with my login code", "relevant": ["doc_004"]}
+{"id": "q03", "query": "I want to move my shop to a bigger package with more orders", "relevant": ["doc_013", "doc_023"]}
+{"id": "q04", "query": "a shopper changed her mind and wants her money back", "relevant": ["doc_027", "doc_056"]}
+{"id": "q05", "query": "how can a customer buy an item that is currently sold out", "relevant": ["doc_045"]}
+{"id": "q06", "query": "upload a spreadsheet with hundreds of products at once", "relevant": ["doc_040"]}
+{"id": "q07", "query": "the customer paid but the order never appeared in the dashboard", "relevant": ["doc_050", "doc_059"]}
+{"id": "q08", "query": "make a promo code that only works once", "relevant": ["doc_062"]}
+{"id": "q09", "query": "download last month's orders as an excel file", "relevant": ["doc_074", "doc_073"]}
+{"id": "q10", "query": "link my store with Instagram shopping", "relevant": ["doc_085"]}
+{"id": "q11", "query": "change the font and colours of my shop", "relevant": ["doc_104"]}
+{"id": "q12", "query": "point my own web address at the store", "relevant": ["doc_101"]}
+{"id": "q13", "query": "my login is blocked after several wrong attempts", "relevant": ["doc_009"]}
+{"id": "q14", "query": "where does the traffic on my website come from", "relevant": ["doc_075"]}
+{"id": "q15", "query": "how much will delivery cost for a heavy parcel", "relevant": ["doc_028", "doc_047"]}
+{"id": "q16", "query": "the parcel still has not arrived, where do I check", "relevant": ["doc_029", "doc_035"]}
+{"id": "q17", "query": "I need a proper invoice that shows our company tax number", "relevant": ["doc_015", "doc_020"]}
+{"id": "q18", "query": "when can I call a human about a problem", "relevant": ["doc_110", "doc_111"]}
+{"id": "q19", "query": "add a colleague who can only read the orders", "relevant": ["doc_010", "doc_007"]}
+{"id": "q20", "query": "keep a copy of all shop data in case something breaks", "relevant": ["doc_120"]}
+{"id": "q21", "query": "SKU-1024 needs a different code", "relevant": ["doc_046"]}
+{"id": "q22", "query": "ERR_GATEWAY_TIMEOUT keeps appearing at checkout", "relevant": ["doc_054"]}
