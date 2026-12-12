@@ -1,0 +1,271 @@
+{
+  "top_k": 5,
+  "documents": 120,
+  "queries": 22,
+  "models": [
+    {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "dimension": 384,
+      "documents": 120,
+      "document_encode_seconds": 4.663,
+      "index_from_cache": true,
+      "model_load_seconds": 1.049,
+      "startup_seconds": 23.902,
+      "query_embed_ms_median": 23.485,
+      "query_total_ms_median": 23.6,
+      "recall_at_k": 0.9318,
+      "mrr_at_k": 0.8447,
+      "hits": 22,
+      "misses": []
+    },
+    {
+      "model": "sentence-transformers/all-mpnet-base-v2",
+      "dimension": 768,
+      "documents": 120,
+      "document_encode_seconds": 30.742,
+      "index_from_cache": true,
+      "model_load_seconds": 2.323,
+      "startup_seconds": 2.36,
+      "query_embed_ms_median": 110.418,
+      "query_total_ms_median": 110.571,
+      "recall_at_k": 0.9318,
+      "mrr_at_k": 0.8674,
+      "hits": 22,
+      "misses": []
+    },
+    {
+      "model": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
+      "dimension": 768,
+      "documents": 120,
+      "document_encode_seconds": 32.554,
+      "index_from_cache": true,
+      "model_load_seconds": 1.89,
+      "startup_seconds": 1.939,
+      "query_embed_ms_median": 132.747,
+      "query_total_ms_median": 132.909,
+      "recall_at_k": 0.9318,
+      "mrr_at_k": 0.7803,
+      "hits": 22,
+      "misses": []
+    }
+  ],
+  "lexical": {
+    "recall_at_k": 0.6818,
+    "mrr_at_k": 0.575,
+    "misses": [
+      "q02",
+      "q05",
+      "q07",
+      "q12"
+    ]
+  },
+  "per_query_first_rank": {
+    "q01": {
+      "query": "how do I change the password on my account",
+      "expected": [
+        "doc_001"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 1
+    },
+    "q02": {
+      "query": "I am not receiving the text message with my login code",
+      "expected": [
+        "doc_004"
+      ],
+      "all-MiniLM-L6-v2": 2,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 4
+    },
+    "q03": {
+      "query": "I want to move my shop to a bigger package with more orders",
+      "expected": [
+        "doc_013",
+        "doc_023"
+      ],
+      "all-MiniLM-L6-v2": 2,
+      "all-mpnet-base-v2": 3,
+      "multi-qa-mpnet-base-dot-v1": 1
+    },
+    "q04": {
+      "query": "a shopper changed her mind and wants her money back",
+      "expected": [
+        "doc_027",
+        "doc_056"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 1
+    },
+    "q05": {
+      "query": "how can a customer buy an item that is currently sold out",
+      "expected": [
+        "doc_045"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 1
+    },
+    "q06": {
+      "query": "upload a spreadsheet with hundreds of products at once",
+      "expected": [
+        "doc_040"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 1
+    },
+    "q07": {
+      "query": "the customer paid but the order never appeared in the dashboard",
+      "expected": [
+        "doc_050",
+        "doc_059"
+      ],
+      "all-MiniLM-L6-v2": 2,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 2
+    },
+    "q08": {
+      "query": "make a promo code that only works once",
+      "expected": [
+        "doc_062"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 1
+    },
+    "q09": {
+      "query": "download last month's orders as an excel file",
+      "expected": [
+        "doc_074",
+        "doc_073"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 1
+    },
+    "q10": {
+      "query": "link my store with Instagram shopping",
+      "expected": [
+        "doc_085"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 1
+    },
+    "q11": {
+      "query": "change the font and colours of my shop",
+      "expected": [
+        "doc_104"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 2
+    },
+    "q12": {
+      "query": "point my own web address at the store",
+      "expected": [
+        "doc_101"
+      ],
+      "all-MiniLM-L6-v2": 3,
+      "all-mpnet-base-v2": 4,
+      "multi-qa-mpnet-base-dot-v1": 3
+    },
+    "q13": {
+      "query": "my login is blocked after several wrong attempts",
+      "expected": [
+        "doc_009"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 1
+    },
+    "q14": {
+      "query": "where does the traffic on my website come from",
+      "expected": [
+        "doc_075"
+      ],
+      "all-MiniLM-L6-v2": 2,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 1
+    },
+    "q15": {
+      "query": "how much will delivery cost for a heavy parcel",
+      "expected": [
+        "doc_028",
+        "doc_047"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 2,
+      "multi-qa-mpnet-base-dot-v1": 3
+    },
+    "q16": {
+      "query": "the parcel still has not arrived, where do I check",
+      "expected": [
+        "doc_029",
+        "doc_035"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 1
+    },
+    "q17": {
+      "query": "I need a proper invoice that shows our company tax number",
+      "expected": [
+        "doc_015",
+        "doc_020"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 1
+    },
+    "q18": {
+      "query": "when can I call a human about a problem",
+      "expected": [
+        "doc_110",
+        "doc_111"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 2,
+      "multi-qa-mpnet-base-dot-v1": 2
+    },
+    "q19": {
+      "query": "add a colleague who can only read the orders",
+      "expected": [
+        "doc_010",
+        "doc_007"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 4
+    },
+    "q20": {
+      "query": "keep a copy of all shop data in case something breaks",
+      "expected": [
+        "doc_120"
+      ],
+      "all-MiniLM-L6-v2": 4,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 1
+    },
+    "q21": {
+      "query": "SKU-1024 needs a different code",
+      "expected": [
+        "doc_046"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 2,
+      "multi-qa-mpnet-base-dot-v1": 2
+    },
+    "q22": {
+      "query": "ERR_GATEWAY_TIMEOUT keeps appearing at checkout",
+      "expected": [
+        "doc_054"
+      ],
+      "all-MiniLM-L6-v2": 1,
+      "all-mpnet-base-v2": 1,
+      "multi-qa-mpnet-base-dot-v1": 1
+    }
+  }
+}

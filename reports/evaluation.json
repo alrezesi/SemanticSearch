@@ -1,0 +1,808 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 5,
+  "documents": 120,
+  "dimension": 384,
+  "document_encode_seconds": 4.663,
+  "index_loaded_from_cache": true,
+  "startup_seconds": 25.106,
+  "timings": {
+    "query_embed_ms_median": 25.147,
+    "query_embed_ms_max": 65.731,
+    "vector_compare_ms_median": 0.119,
+    "total_query_ms_median": 25.261,
+    "total_query_ms_max": 67.194
+  },
+  "semantic": {
+    "label": "sentence-transformers/all-MiniLM-L6-v2",
+    "k": 5,
+    "recall_at_k": 0.9318,
+    "mrr_at_k": 0.8447,
+    "queries": 22,
+    "misses": [],
+    "outcomes": [
+      {
+        "query_id": "q01",
+        "query": "how do I change the password on my account",
+        "relevant": [
+          "doc_001"
+        ],
+        "ranked": [
+          "doc_001",
+          "doc_009",
+          "doc_002",
+          "doc_012",
+          "doc_057"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q02",
+        "query": "I am not receiving the text message with my login code",
+        "relevant": [
+          "doc_004"
+        ],
+        "ranked": [
+          "doc_002",
+          "doc_004",
+          "doc_001",
+          "doc_012",
+          "doc_088"
+        ],
+        "first_relevant_rank": 2,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5
+      },
+      {
+        "query_id": "q03",
+        "query": "I want to move my shop to a bigger package with more orders",
+        "relevant": [
+          "doc_013",
+          "doc_023"
+        ],
+        "ranked": [
+          "doc_014",
+          "doc_013",
+          "doc_023",
+          "doc_025",
+          "doc_086"
+        ],
+        "first_relevant_rank": 2,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5
+      },
+      {
+        "query_id": "q04",
+        "query": "a shopper changed her mind and wants her money back",
+        "relevant": [
+          "doc_027",
+          "doc_056"
+        ],
+        "ranked": [
+          "doc_056",
+          "doc_027",
+          "doc_052",
+          "doc_050",
+          "doc_071"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q05",
+        "query": "how can a customer buy an item that is currently sold out",
+        "relevant": [
+          "doc_045"
+        ],
+        "ranked": [
+          "doc_045",
+          "doc_090",
+          "doc_027",
+          "doc_048",
+          "doc_091"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q06",
+        "query": "upload a spreadsheet with hundreds of products at once",
+        "relevant": [
+          "doc_040"
+        ],
+        "ranked": [
+          "doc_040",
+          "doc_074",
+          "doc_120",
+          "doc_043",
+          "doc_086"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q07",
+        "query": "the customer paid but the order never appeared in the dashboard",
+        "relevant": [
+          "doc_050",
+          "doc_059"
+        ],
+        "ranked": [
+          "doc_054",
+          "doc_050",
+          "doc_109",
+          "doc_035",
+          "doc_086"
+        ],
+        "first_relevant_rank": 2,
+        "recall": 0.5,
+        "reciprocal_rank": 0.5
+      },
+      {
+        "query_id": "q08",
+        "query": "make a promo code that only works once",
+        "relevant": [
+          "doc_062"
+        ],
+        "ranked": [
+          "doc_062",
+          "doc_061",
+          "doc_071",
+          "doc_067",
+          "doc_070"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q09",
+        "query": "download last month's orders as an excel file",
+        "relevant": [
+          "doc_074",
+          "doc_073"
+        ],
+        "ranked": [
+          "doc_074",
+          "doc_083",
+          "doc_120",
+          "doc_040",
+          "doc_086"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 0.5,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q10",
+        "query": "link my store with Instagram shopping",
+        "relevant": [
+          "doc_085"
+        ],
+        "ranked": [
+          "doc_085",
+          "doc_090",
+          "doc_107",
+          "doc_087",
+          "doc_086"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q11",
+        "query": "change the font and colours of my shop",
+        "relevant": [
+          "doc_104"
+        ],
+        "ranked": [
+          "doc_104",
+          "doc_097",
+          "doc_038",
+          "doc_107",
+          "doc_052"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q12",
+        "query": "point my own web address at the store",
+        "relevant": [
+          "doc_101"
+        ],
+        "ranked": [
+          "doc_090",
+          "doc_069",
+          "doc_101",
+          "doc_025",
+          "doc_107"
+        ],
+        "first_relevant_rank": 3,
+        "recall": 1.0,
+        "reciprocal_rank": 0.3333
+      },
+      {
+        "query_id": "q13",
+        "query": "my login is blocked after several wrong attempts",
+        "relevant": [
+          "doc_009"
+        ],
+        "ranked": [
+          "doc_009",
+          "doc_002",
+          "doc_001",
+          "doc_096",
+          "doc_050"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q14",
+        "query": "where does the traffic on my website come from",
+        "relevant": [
+          "doc_075"
+        ],
+        "ranked": [
+          "doc_087",
+          "doc_075",
+          "doc_076",
+          "doc_105",
+          "doc_064"
+        ],
+        "first_relevant_rank": 2,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5
+      },
+      {
+        "query_id": "q15",
+        "query": "how much will delivery cost for a heavy parcel",
+        "relevant": [
+          "doc_028",
+          "doc_047"
+        ],
+        "ranked": [
+          "doc_028",
+          "doc_031",
+          "doc_063",
+          "doc_032",
+          "doc_035"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 0.5,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q16",
+        "query": "the parcel still has not arrived, where do I check",
+        "relevant": [
+          "doc_029",
+          "doc_035"
+        ],
+        "ranked": [
+          "doc_035",
+          "doc_036",
+          "doc_027",
+          "doc_029",
+          "doc_109"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q17",
+        "query": "I need a proper invoice that shows our company tax number",
+        "relevant": [
+          "doc_015",
+          "doc_020"
+        ],
+        "ranked": [
+          "doc_015",
+          "doc_020",
+          "doc_089",
+          "doc_016",
+          "doc_094"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q18",
+        "query": "when can I call a human about a problem",
+        "relevant": [
+          "doc_110",
+          "doc_111"
+        ],
+        "ranked": [
+          "doc_111",
+          "doc_110",
+          "doc_112",
+          "doc_036",
+          "doc_109"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q19",
+        "query": "add a colleague who can only read the orders",
+        "relevant": [
+          "doc_010",
+          "doc_007"
+        ],
+        "ranked": [
+          "doc_007",
+          "doc_026",
+          "doc_092",
+          "doc_086",
+          "doc_010"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q20",
+        "query": "keep a copy of all shop data in case something breaks",
+        "relevant": [
+          "doc_120"
+        ],
+        "ranked": [
+          "doc_048",
+          "doc_069",
+          "doc_078",
+          "doc_120",
+          "doc_040"
+        ],
+        "first_relevant_rank": 4,
+        "recall": 1.0,
+        "reciprocal_rank": 0.25
+      },
+      {
+        "query_id": "q21",
+        "query": "SKU-1024 needs a different code",
+        "relevant": [
+          "doc_046"
+        ],
+        "ranked": [
+          "doc_046",
+          "doc_066",
+          "doc_012",
+          "doc_004",
+          "doc_058"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q22",
+        "query": "ERR_GATEWAY_TIMEOUT keeps appearing at checkout",
+        "relevant": [
+          "doc_054"
+        ],
+        "ranked": [
+          "doc_054",
+          "doc_096",
+          "doc_050",
+          "doc_110",
+          "doc_115"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      }
+    ]
+  },
+  "lexical": {
+    "label": "lexical-baseline",
+    "k": 5,
+    "recall_at_k": 0.6818,
+    "mrr_at_k": 0.575,
+    "queries": 22,
+    "misses": [
+      "q02",
+      "q05",
+      "q07",
+      "q12"
+    ],
+    "outcomes": [
+      {
+        "query_id": "q01",
+        "query": "how do I change the password on my account",
+        "relevant": [
+          "doc_001"
+        ],
+        "ranked": [
+          "doc_096",
+          "doc_001",
+          "doc_009",
+          "doc_005",
+          "doc_002"
+        ],
+        "first_relevant_rank": 2,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5
+      },
+      {
+        "query_id": "q02",
+        "query": "I am not receiving the text message with my login code",
+        "relevant": [
+          "doc_004"
+        ],
+        "ranked": [
+          "doc_088",
+          "doc_012",
+          "doc_066",
+          "doc_069",
+          "doc_011"
+        ],
+        "first_relevant_rank": null,
+        "recall": 0.0,
+        "reciprocal_rank": 0.0
+      },
+      {
+        "query_id": "q03",
+        "query": "I want to move my shop to a bigger package with more orders",
+        "relevant": [
+          "doc_013",
+          "doc_023"
+        ],
+        "ranked": [
+          "doc_118",
+          "doc_048",
+          "doc_086",
+          "doc_022",
+          "doc_023"
+        ],
+        "first_relevant_rank": 5,
+        "recall": 0.5,
+        "reciprocal_rank": 0.2
+      },
+      {
+        "query_id": "q04",
+        "query": "a shopper changed her mind and wants her money back",
+        "relevant": [
+          "doc_027",
+          "doc_056"
+        ],
+        "ranked": [
+          "doc_027",
+          "doc_056",
+          "doc_034",
+          "doc_053",
+          "doc_058"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q05",
+        "query": "how can a customer buy an item that is currently sold out",
+        "relevant": [
+          "doc_045"
+        ],
+        "ranked": [
+          "doc_090",
+          "doc_035",
+          "doc_036",
+          "doc_037",
+          "doc_067"
+        ],
+        "first_relevant_rank": null,
+        "recall": 0.0,
+        "reciprocal_rank": 0.0
+      },
+      {
+        "query_id": "q06",
+        "query": "upload a spreadsheet with hundreds of products at once",
+        "relevant": [
+          "doc_040"
+        ],
+        "ranked": [
+          "doc_040",
+          "doc_091",
+          "doc_074",
+          "doc_041",
+          "doc_099"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q07",
+        "query": "the customer paid but the order never appeared in the dashboard",
+        "relevant": [
+          "doc_050",
+          "doc_059"
+        ],
+        "ranked": [
+          "doc_026",
+          "doc_054",
+          "doc_057",
+          "doc_089",
+          "doc_067"
+        ],
+        "first_relevant_rank": null,
+        "recall": 0.0,
+        "reciprocal_rank": 0.0
+      },
+      {
+        "query_id": "q08",
+        "query": "make a promo code that only works once",
+        "relevant": [
+          "doc_062"
+        ],
+        "ranked": [
+          "doc_004",
+          "doc_097",
+          "doc_062",
+          "doc_105",
+          "doc_001"
+        ],
+        "first_relevant_rank": 3,
+        "recall": 1.0,
+        "reciprocal_rank": 0.3333
+      },
+      {
+        "query_id": "q09",
+        "query": "download last month's orders as an excel file",
+        "relevant": [
+          "doc_074",
+          "doc_073"
+        ],
+        "ranked": [
+          "doc_074",
+          "doc_080",
+          "doc_015",
+          "doc_040",
+          "doc_022"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 0.5,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q10",
+        "query": "link my store with Instagram shopping",
+        "relevant": [
+          "doc_085"
+        ],
+        "ranked": [
+          "doc_085",
+          "doc_064",
+          "doc_002",
+          "doc_009",
+          "doc_010"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q11",
+        "query": "change the font and colours of my shop",
+        "relevant": [
+          "doc_104"
+        ],
+        "ranked": [
+          "doc_104",
+          "doc_038",
+          "doc_048",
+          "doc_086",
+          "doc_105"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q12",
+        "query": "point my own web address at the store",
+        "relevant": [
+          "doc_101"
+        ],
+        "ranked": [
+          "doc_052",
+          "doc_064",
+          "doc_038",
+          "doc_063",
+          "doc_097"
+        ],
+        "first_relevant_rank": null,
+        "recall": 0.0,
+        "reciprocal_rank": 0.0
+      },
+      {
+        "query_id": "q13",
+        "query": "my login is blocked after several wrong attempts",
+        "relevant": [
+          "doc_009"
+        ],
+        "ranked": [
+          "doc_009",
+          "doc_050",
+          "doc_011",
+          "doc_067",
+          "doc_107"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q14",
+        "query": "where does the traffic on my website come from",
+        "relevant": [
+          "doc_075"
+        ],
+        "ranked": [
+          "doc_059",
+          "doc_075",
+          "doc_078"
+        ],
+        "first_relevant_rank": 2,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5
+      },
+      {
+        "query_id": "q15",
+        "query": "how much will delivery cost for a heavy parcel",
+        "relevant": [
+          "doc_028",
+          "doc_047"
+        ],
+        "ranked": [
+          "doc_031",
+          "doc_030",
+          "doc_035",
+          "doc_047",
+          "doc_094"
+        ],
+        "first_relevant_rank": 4,
+        "recall": 0.5,
+        "reciprocal_rank": 0.25
+      },
+      {
+        "query_id": "q16",
+        "query": "the parcel still has not arrived, where do I check",
+        "relevant": [
+          "doc_029",
+          "doc_035"
+        ],
+        "ranked": [
+          "doc_004",
+          "doc_108",
+          "doc_035",
+          "doc_026",
+          "doc_052"
+        ],
+        "first_relevant_rank": 3,
+        "recall": 0.5,
+        "reciprocal_rank": 0.3333
+      },
+      {
+        "query_id": "q17",
+        "query": "I need a proper invoice that shows our company tax number",
+        "relevant": [
+          "doc_015",
+          "doc_020"
+        ],
+        "ranked": [
+          "doc_015",
+          "doc_020",
+          "doc_024",
+          "doc_016",
+          "doc_012"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q18",
+        "query": "when can I call a human about a problem",
+        "relevant": [
+          "doc_110",
+          "doc_111"
+        ],
+        "ranked": [
+          "doc_107",
+          "doc_109",
+          "doc_111",
+          "doc_119"
+        ],
+        "first_relevant_rank": 3,
+        "recall": 0.5,
+        "reciprocal_rank": 0.3333
+      },
+      {
+        "query_id": "q19",
+        "query": "add a colleague who can only read the orders",
+        "relevant": [
+          "doc_010",
+          "doc_007"
+        ],
+        "ranked": [
+          "doc_007",
+          "doc_019",
+          "doc_092",
+          "doc_020",
+          "doc_021"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 0.5,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q20",
+        "query": "keep a copy of all shop data in case something breaks",
+        "relevant": [
+          "doc_120"
+        ],
+        "ranked": [
+          "doc_076",
+          "doc_061",
+          "doc_111",
+          "doc_116",
+          "doc_120"
+        ],
+        "first_relevant_rank": 5,
+        "recall": 1.0,
+        "reciprocal_rank": 0.2
+      },
+      {
+        "query_id": "q21",
+        "query": "SKU-1024 needs a different code",
+        "relevant": [
+          "doc_046"
+        ],
+        "ranked": [
+          "doc_046",
+          "doc_082",
+          "doc_003",
+          "doc_004",
+          "doc_012"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "query_id": "q22",
+        "query": "ERR_GATEWAY_TIMEOUT keeps appearing at checkout",
+        "relevant": [
+          "doc_054"
+        ],
+        "ranked": [
+          "doc_054",
+          "doc_011",
+          "doc_075",
+          "doc_019",
+          "doc_028"
+        ],
+        "first_relevant_rank": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0
+      }
+    ]
+  },
+  "lexical_recall_at_k": 0.6818,
+  "lexical_mrr_at_k": 0.575,
+  "queries_semantic_better": 11,
+  "queries_lexical_better": 0
+}
